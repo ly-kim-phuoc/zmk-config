@@ -60,9 +60,9 @@
 // |  ENT |  X  |  C  |  L  |  P  |  V  |   |  ;  |  U   |  O  |  Y  |  K  |   `  |
 //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
                         bindings = <
-   &kp ESC   &kp W &kp F &kp M &kp G &kp Z   &kp FSLH &kp DOT  &kp Q     &kp SQT   &kp GRAVE    &caps_word
+   &kp ESC   &kp W &kp F &kp M &kp G &kp Z   &kp FSLH &kp DOT  &kp Q     &kp SQT   &kp GRAVE    &to 1
    &kp BSPC &mt LGUI R &mt LALT S &mt LSHFT N &mt LCTRL D &kp B   &kp COMMA &mt RCTRL A  &mt RSHFT E     &mt RALT I   &mt RGUI H &kp EQUAL
-   &to 4 &kp X &kp C &kp L &kp P &kp V   &kp SEMI &kp U  &kp O &kp Y &kp K &kp BSLH
+   &caps_word &kp X &kp C &kp L &kp P &kp V   &kp SEMI &kp U  &kp O &kp Y &kp K &kp BSLH
                   &lt 1 TAB &kp SPACE &lt 2 ENTER   &kp J &kp T &lt 3 MINUS
                         >;
                 };
@@ -76,7 +76,7 @@
    &trans   &kp INS    &kp HOME       &kp UP       &kp END       &kp PG_UP         &mkp MB3 &mkp MB1 &mmv MOVE_UP  &mkp MB2 &msc SCRL_UP &kp C_VOL_UP
    &trans   &kp DEL    &kp LEFT     &kp DOWN &kp RIGHT &kp PG_DN   &mkp MB4  &mmv MOVE_LEFT    &mmv MOVE_DOWN  &mmv MOVE_RIGHT &msc SCRL_DOWN &kp C_VOL_DN
    &kp ENTER   &kp CAPS       &kp PRINTSCREEN       &kp K_APP       &mkp MB1       &mkp MB2         &mkp MB5 &msc SCRL_LEFT  &mkp MB5 &msc SCRL_RIGHT &mkp MB1 &kp C_PLAY_PAUSE
-                                    &trans     &dm PLAY       &dm RECORD     &dm_real RECORD  &dm_real PLAY   &type_creds
+                                    &to 2     &dm PLAY       &dm RECORD     &dm_real RECORD  &dm_real PLAY   &type_creds
                         >;
                 };
 
@@ -90,7 +90,7 @@
    &trans &kp EXCL &kp AT   &kp HASH   &kp DOLLAR &kp PERCENT     &kp CARET &kp AMPS  &kp ASTRK &kp LPAR &kp RPAR &kp MINUS
    &trans &kp N1     &kp N2     &kp N3     &kp N4     &kp N5    &kp N6     &kp N7     &kp N8     &kp N9     &kp N0 &kp EQUAL
    &trans &kp N0     &kp N9     &kp N8     &kp N7     &kp N6   &kp LEFT_BRACKET &kp RIGHT_BRACKET  &kp COMMA &kp DOT &kp SLASH &kp PLUS
-                             &trans &trans   &trans   &trans   &kp SPACE    &kp COLON
+                             &to 3 &trans   &trans   &trans   &kp SPACE    &kp COLON
                         >;
                 };
                 function_layer {
@@ -103,7 +103,7 @@
    &trans &bt BT_SEL 0 &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3  &bt BT_SEL 4        &kp F1 &kp F2 &kp F3 &kp F4 &kp F5 &kp F6
    &trans &out OUT_TOG     &bootloader      &bt BT_CLR    &kp N4     &kp N5    &kp F7 &kp F8 &kp F9 &kp F10 &kp F11 &kp F12
    &trans &kp N0     &kp N9     &kp N8     &kp N7     &kp N6    &mkp MB5 &msc SCRL_LEFT  &mkp MB5 &msc SCRL_RIGHT &kp RPAR &kp BSPC
-                             &trans &trans   &trans   &trans   &trans    &trans
+                             &to 4 &trans   &trans   &trans   &trans    &trans
                         >;
                 };
  
@@ -117,7 +117,7 @@
    &kp ESC   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp UP     &kp O   &kp P    &kp LEFT_BRACKET
    &kp TAB &kp A &kp S &kp D &kp F &kp G   &kp H &kp LEFT  &kp DOWN     &kp RIGHT   &kp SEMI &kp SQT
    &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &to 0
-                  &kp LALT &kp SPACE &kp LCTRL   &kp M &kp N &kp M
+                  &to 0 &kp SPACE &kp LCTRL   &kp M &kp N &kp M
                         >;
                 };
         };
